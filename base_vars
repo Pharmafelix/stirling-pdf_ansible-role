@@ -1,0 +1,4 @@
+##### Stirling - PDF #####
+##### Stirling is similiar to Adbode PDF but free #####
+# Default: stirling_pdf_port_http: "22332 (8080 in the container!!!!)"
+stirling_pdf_enabled: true
