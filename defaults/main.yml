@@ -1,0 +1,23 @@
+---
+# enable or disable the application
+stirling_pdf_enabled: false
+stirling_pdf_available_externally: false
+
+# directories
+stirling_pdf_data_directory: "{{ docker_home }}/stirling_pdf"
+stirling_pdf_trainingData_directory: "{{ stirling_pdf_data_directory }}/trainingdata"
+stirling_pdf_extraConfigs_directory: "{{ stirling_pdf_data_directory }}/extraconfigs"
+stirling_pdf_customFiles_directory: "{{ stirling_pdf_data_directory }}/customfiles"
+stirling_pdf_logs_directory: "{{ stirling_pdf_data_directory }}/logs"
+
+# network
+stirling_pdf_hostname: "stirling_pdf"
+stirling_pdf_port_http: "22332"
+
+# docker
+stirling_pdf_container_name: "stirling_pdf"
+stirling_pdf_image_name: "stirlingtools/stirling-pdf"
+stirling_pdf_image_version: "latest"
+
+# specs
+stirling_pdf_memory: "1g"
